@@ -1,4 +1,4 @@
-# toolguard
+# @touseef845/toolguard
 
 **The standalone, zero-dependency, framework-agnostic Tool Execution Engine for AI agents.**
 
@@ -14,13 +14,13 @@ Most agent frameworks focus on prompts, memory, and workflow graphs—leaving de
 ## 60-Second Quickstart
 
 ```bash
-npm install toolguard
+npm install @touseef845/toolguard
 ```
 
 ### Wrap any async function in 30 seconds (`guardTool`)
 
 ```ts
-import { guardTool, v } from 'toolguard';
+import { guardTool, v } from '@touseef845/toolguard';
 
 const issueRefund = guardTool(
   async ({ orderId, amount }: { orderId: string; amount: number }) => {
@@ -125,7 +125,7 @@ const txResult = await engine.transaction(ctx, async (tx) => {
 
 ### 5. Deterministic Replay & Time-Travel Debugger
 ```ts
-import { ReplayEngine, diffTraces } from 'toolguard';
+import { ReplayEngine, diffTraces } from '@touseef845/toolguard';
 
 const replayer = new ReplayEngine();
 const offline = replayer.replayOffline(trace); // Zero live tool calls
@@ -146,7 +146,7 @@ console.log(diff.summary);
 
 ## Universal Plug-and-Play Adapters
 
-Import from `toolguard` or `toolguard/adapters`:
+Import from `@touseef845/toolguard` or `@touseef845/toolguard/adapters`:
 
 ### OpenAI, Anthropic & Google Gemini
 ```ts
@@ -154,7 +154,7 @@ import {
   toOpenAITools, handleOpenAIToolCall,
   toAnthropicTools, handleAnthropicToolUse,
   toGeminiTools, handleGeminiFunctionCall,
-} from 'toolguard/adapters';
+} from '@touseef845/toolguard/adapters';
 
 // OpenAI
 const tools = toOpenAITools(engine);
@@ -171,7 +171,7 @@ const { part } = await handleGeminiFunctionCall(engine, fnCall, ctx);
 
 ### MCP Server Middleware
 ```ts
-import { createGuardedMcpRegistry } from 'toolguard/adapters';
+import { createGuardedMcpRegistry } from '@touseef845/toolguard/adapters';
 
 const mcp = createGuardedMcpRegistry(engine, {
   defaultSessionId: 'mcp-session',

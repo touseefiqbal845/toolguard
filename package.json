@@ -1,5 +1,5 @@
 {
-  "name": "toolguard",
+  "name": "@touseef845/toolguard",
   "version": "1.0.0",
   "description": "Standalone, zero-dependency, framework-agnostic Tool Execution Engine for AI agents: contracts, signed receipts, blast-radius firewall, shadow diff sandbox, transactional sagas, and time-travel replay.",
   "keywords": [
@@ -65,6 +65,9 @@
     "README.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "npm run clean && tsup",
     "typecheck": "tsc --noEmit",
