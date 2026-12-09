@@ -36,7 +36,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "toolguard": "./dist/cli.js"
+    "toolguard": "dist/cli.js"
   },
   "exports": {
     ".": {
